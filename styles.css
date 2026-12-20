@@ -1272,6 +1272,30 @@ h2 em {
   color: var(--orange);
   font-size: 0.78rem;
 }
+.team-grid .role-pain {
+  min-height: 0;
+  margin: 24px 0 0;
+  padding: 14px 16px;
+  border-radius: 4px;
+  background: rgba(21, 21, 21, 0.05);
+  color: #4e4b47;
+  font-size: 0.95rem;
+  font-style: italic;
+  line-height: 1.45;
+}
+.team-grid .role-pain span {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--orange-dark);
+  font-size: 0.68rem;
+  font-style: normal;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.team-grid .role-pain + h3 {
+  margin-top: 28px;
+}
 .referral-card {
   display: grid;
   grid-template-columns: 1.4fr auto;
