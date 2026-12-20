@@ -1274,7 +1274,7 @@ h2 em {
 }
 .team-grid .role-pain {
   min-height: 0;
-  margin: 24px 0 0;
+  margin: 0 0 18px;
   padding: 14px 16px;
   border-radius: 4px;
   background: rgba(21, 21, 21, 0.05);
@@ -1293,7 +1293,7 @@ h2 em {
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
-.team-grid .role-pain + h3 {
+.team-grid .role-number + h3 {
   margin-top: 28px;
 }
 .referral-card {
