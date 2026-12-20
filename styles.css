@@ -1676,6 +1676,12 @@ h2 em {
   color: rgba(255, 255, 255, 0.9);
   font-size: 0.93rem;
 }
+.cta-copy p strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #fff;
+  font-size: 1.15rem;
+}
 .cta-actions {
   position: relative;
   z-index: 2;
